@@ -1,0 +1,7 @@
+# Pinned reference environment for reproducing EvolveGym tables, metrics, and figures
+# (requires Python 3.11 or 3.12).
+# Install with: pip install -r requirements-repro.txt && pip install -e .
+numpy==1.26.4
+scipy==1.17.1
+pandas==2.3.3
+matplotlib==3.10.1

@@ -1,0 +1,15 @@
+# Generated local outputs
+tables_out/
+figures_out/
+data/
+output/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store

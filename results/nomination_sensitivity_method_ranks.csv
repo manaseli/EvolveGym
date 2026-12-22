@@ -1,0 +1,944 @@
+panel,metric,k,method,rank,mean
+ladder_a_80,P10,4,EVOLVEpro (ESM-2 15B),2.0,98.6704312115
+ladder_a_80,P10,4,EvolveRank (SaProt-1.3B),1.0,99.7227926078
+ladder_a_80,P10,4,Kermut,3.0,94.6098562628
+ladder_a_80,P10,4,Kermut (random),4.0,65.0256673511
+ladder_a_80,P10,4,Zero-shot ESM-2 650M,6.0,33.726899384
+ladder_a_80,P10,4,Zero-shot SaProt-650M,5.0,36.0369609856
+ladder_a_80,P10,8,EVOLVEpro (ESM-2 15B),2.0,95.3798767967
+ladder_a_80,P10,8,EvolveRank (SaProt-1.3B),1.0,98.5189938398
+ladder_a_80,P10,8,Kermut,3.0,92.5385010267
+ladder_a_80,P10,8,Kermut (random),4.0,61.750513347
+ladder_a_80,P10,8,Zero-shot ESM-2 650M,6.0,32.0585215606
+ladder_a_80,P10,8,Zero-shot SaProt-650M,5.0,35.1899383984
+ladder_a_80,P10,16,EVOLVEpro (ESM-2 15B),3.0,85.6108829569
+ladder_a_80,P10,16,EvolveRank (SaProt-1.3B),1.0,92.636036961
+ladder_a_80,P10,16,Kermut,2.0,86.4720225873
+ladder_a_80,P10,16,Kermut (random),4.0,56.6427104723
+ladder_a_80,P10,16,Zero-shot ESM-2 650M,6.0,30.0436344969
+ladder_a_80,P10,16,Zero-shot SaProt-650M,5.0,32.1611909651
+ladder_a_80,P5,4,EVOLVEpro (ESM-2 15B),2.0,91.3501026694
+ladder_a_80,P5,4,EvolveRank (SaProt-1.3B),1.0,97.8490759754
+ladder_a_80,P5,4,Kermut,3.0,88.6190965092
+ladder_a_80,P5,4,Kermut (random),4.0,53.5164271047
+ladder_a_80,P5,4,Zero-shot ESM-2 650M,6.0,21.3039014374
+ladder_a_80,P5,4,Zero-shot SaProt-650M,5.0,24.4353182752
+ladder_a_80,P5,8,EVOLVEpro (ESM-2 15B),3.0,80.9137577002
+ladder_a_80,P5,8,EvolveRank (SaProt-1.3B),1.0,92.0841889117
+ladder_a_80,P5,8,Kermut,2.0,82.2458932238
+ladder_a_80,P5,8,Kermut (random),4.0,47.6796714579
+ladder_a_80,P5,8,Zero-shot ESM-2 650M,6.0,19.9178644764
+ladder_a_80,P5,8,Zero-shot SaProt-650M,5.0,22.8439425051
+ladder_a_80,P5,16,EVOLVEpro (ESM-2 15B),3.0,62.5256673511
+ladder_a_80,P5,16,EvolveRank (SaProt-1.3B),1.0,77.4794661191
+ladder_a_80,P5,16,Kermut,2.0,68.5613449692
+ladder_a_80,P5,16,Kermut (random),4.0,40.8354722793
+ladder_a_80,P5,16,Zero-shot ESM-2 650M,6.0,17.9928131417
+ladder_a_80,P5,16,Zero-shot SaProt-650M,5.0,19.6226899384
+ladder_a_80,P1,4,EVOLVEpro (ESM-2 15B),3.0,47.6437371663
+ladder_a_80,P1,4,EvolveRank (SaProt-1.3B),1.0,67.5564681725
+ladder_a_80,P1,4,Kermut,2.0,53.0133470226
+ladder_a_80,P1,4,Kermut (random),4.0,22.7207392197
+ladder_a_80,P1,4,Zero-shot ESM-2 650M,6.0,6.8788501027
+ladder_a_80,P1,4,Zero-shot SaProt-650M,5.0,8.9835728953
+ladder_a_80,P1,8,EVOLVEpro (ESM-2 15B),3.0,31.2679671458
+ladder_a_80,P1,8,EvolveRank (SaProt-1.3B),1.0,46.8146817248
+ladder_a_80,P1,8,Kermut,2.0,36.8480492813
+ladder_a_80,P1,8,Kermut (random),4.0,17.3151950719
+ladder_a_80,P1,8,Zero-shot ESM-2 650M,6.0,6.339835729
+ladder_a_80,P1,8,Zero-shot SaProt-650M,5.0,7.6745379877
+ladder_a_80,P1,16,EVOLVEpro (ESM-2 15B),3.0,17.5551848049
+ladder_a_80,P1,16,EvolveRank (SaProt-1.3B),1.0,25.648100616
+ladder_a_80,P1,16,Kermut,2.0,20.9278747433
+ladder_a_80,P1,16,Kermut (random),4.0,12.7091889117
+ladder_a_80,P1,16,Zero-shot ESM-2 650M,6.0,5.3259753593
+ladder_a_80,P1,16,Zero-shot SaProt-650M,5.0,6.1986652977
+ladder_a_80,Recall,4,EVOLVEpro (ESM-2 15B),3.0,19.7587268994
+ladder_a_80,Recall,4,EvolveRank (SaProt-1.3B),1.0,33.4496919918
+ladder_a_80,Recall,4,Kermut,2.0,24.9486652977
+ladder_a_80,Recall,4,Kermut (random),4.0,9.4507186858
+ladder_a_80,Recall,4,Zero-shot ESM-2 650M,6.0,2.4640657084
+ladder_a_80,Recall,4,Zero-shot SaProt-650M,5.0,3.6447638604
+ladder_a_80,Recall,8,EVOLVEpro (ESM-2 15B),3.0,22.0970225873
+ladder_a_80,Recall,8,EvolveRank (SaProt-1.3B),1.0,34.0477412731
+ladder_a_80,Recall,8,Kermut,2.0,26.7607802875
+ladder_a_80,Recall,8,Kermut (random),4.0,12.4717659138
+ladder_a_80,Recall,8,Zero-shot ESM-2 650M,6.0,4.4917864476
+ladder_a_80,Recall,8,Zero-shot SaProt-650M,5.0,5.4671457906
+ladder_a_80,Recall,16,EVOLVEpro (ESM-2 15B),3.0,23.2559034908
+ladder_a_80,Recall,16,EvolveRank (SaProt-1.3B),1.0,34.1824948665
+ladder_a_80,Recall,16,Kermut,2.0,27.8015913758
+ladder_a_80,Recall,16,Kermut (random),4.0,16.4899897331
+ladder_a_80,Recall,16,Zero-shot ESM-2 650M,6.0,6.6863449692
+ladder_a_80,Recall,16,Zero-shot SaProt-650M,5.0,7.7002053388
+ladder_a_80,FoundTop1,4,EVOLVEpro (ESM-2 15B),3.0,21.6837782341
+ladder_a_80,FoundTop1,4,EvolveRank (SaProt-1.3B),1.0,36.4065708419
+ladder_a_80,FoundTop1,4,Kermut,2.0,25.5646817248
+ladder_a_80,FoundTop1,4,Kermut (random),4.0,10.6776180698
+ladder_a_80,FoundTop1,4,Zero-shot ESM-2 650M,6.0,2.6694045175
+ladder_a_80,FoundTop1,4,Zero-shot SaProt-650M,5.0,3.9014373717
+ladder_a_80,FoundTop1,8,EVOLVEpro (ESM-2 15B),3.0,22.5051334702
+ladder_a_80,FoundTop1,8,EvolveRank (SaProt-1.3B),1.0,36.5297741273
+ladder_a_80,FoundTop1,8,Kermut,2.0,26.4887063655
+ladder_a_80,FoundTop1,8,Kermut (random),4.0,13.7577002053
+ladder_a_80,FoundTop1,8,Zero-shot ESM-2 650M,6.0,5.1334702259
+ladder_a_80,FoundTop1,8,Zero-shot SaProt-650M,5.0,5.3388090349
+ladder_a_80,FoundTop1,16,EVOLVEpro (ESM-2 15B),3.0,23.1622176591
+ladder_a_80,FoundTop1,16,EvolveRank (SaProt-1.3B),1.0,36.9815195072
+ladder_a_80,FoundTop1,16,Kermut,2.0,27.9466119097
+ladder_a_80,FoundTop1,16,Kermut (random),4.0,18.726899384
+ladder_a_80,FoundTop1,16,Zero-shot ESM-2 650M,6.0,7.8028747433
+ladder_a_80,FoundTop1,16,Zero-shot SaProt-650M,5.0,8.8295687885
+ladder_a_80,UniqPos,4,EVOLVEpro (ESM-2 15B),2.0,2.3227926078
+ladder_a_80,UniqPos,4,EvolveRank (SaProt-1.3B),1.0,2.7063655031
+ladder_a_80,UniqPos,4,Kermut,3.0,2.2459958932
+ladder_a_80,UniqPos,4,Kermut (random),4.0,1.8375770021
+ladder_a_80,UniqPos,4,Zero-shot ESM-2 650M,6.0,1.0554414784
+ladder_a_80,UniqPos,4,Zero-shot SaProt-650M,5.0,1.1273100616
+ladder_a_80,UniqPos,8,EVOLVEpro (ESM-2 15B),2.0,3.5585215606
+ladder_a_80,UniqPos,8,EvolveRank (SaProt-1.3B),1.0,4.323613963
+ladder_a_80,UniqPos,8,Kermut,3.0,3.5203285421
+ladder_a_80,UniqPos,8,Kermut (random),4.0,2.9605749487
+ladder_a_80,UniqPos,8,Zero-shot ESM-2 650M,6.0,1.8069815195
+ladder_a_80,UniqPos,8,Zero-shot SaProt-650M,5.0,1.9240246407
+ladder_a_80,UniqPos,16,EVOLVEpro (ESM-2 15B),3.0,5.387063655
+ladder_a_80,UniqPos,16,EvolveRank (SaProt-1.3B),1.0,6.7205338809
+ladder_a_80,UniqPos,16,Kermut,2.0,5.4338809035
+ladder_a_80,UniqPos,16,Kermut (random),4.0,4.7075975359
+ladder_a_80,UniqPos,16,Zero-shot ESM-2 650M,6.0,3.0287474333
+ladder_a_80,UniqPos,16,Zero-shot SaProt-650M,5.0,3.1889117043
+ladder_a_480,P10,8,EVOLVEpro (ESM-2 15B),2.0,99.8588295688
+ladder_a_480,P10,8,EvolveRank (SaProt-1.3B),1.0,99.9486652977
+ladder_a_480,P10,8,Kermut,3.0,95.7007186858
+ladder_a_480,P10,8,Kermut (random),4.0,78.5523613963
+ladder_a_480,P10,8,Zero-shot ESM-2 650M,6.0,32.0585215606
+ladder_a_480,P10,8,Zero-shot SaProt-650M,5.0,35.1899383984
+ladder_a_480,P10,16,EVOLVEpro (ESM-2 15B),2.0,99.7099589322
+ladder_a_480,P10,16,EvolveRank (SaProt-1.3B),1.0,99.8716632444
+ladder_a_480,P10,16,Kermut,3.0,93.9822895277
+ladder_a_480,P10,16,Kermut (random),4.0,76.53362423
+ladder_a_480,P10,16,Zero-shot ESM-2 650M,6.0,30.0436344969
+ladder_a_480,P10,16,Zero-shot SaProt-650M,5.0,32.1611909651
+ladder_a_480,P10,32,EVOLVEpro (ESM-2 15B),2.0,98.9290297741
+ladder_a_480,P10,32,EvolveRank (SaProt-1.3B),1.0,99.7144507187
+ladder_a_480,P10,32,Kermut,3.0,90.836113963
+ladder_a_480,P10,32,Kermut (random),4.0,72.392838809
+ladder_a_480,P10,32,Zero-shot ESM-2 650M,6.0,27.123973306
+ladder_a_480,P10,32,Zero-shot SaProt-650M,5.0,29.4532854209
+ladder_a_480,P10,64,EVOLVEpro (ESM-2 15B),2.0,91.9475102669
+ladder_a_480,P10,64,EvolveRank (SaProt-1.3B),1.0,98.5616658111
+ladder_a_480,P10,64,Kermut,3.0,83.8010138604
+ladder_a_480,P10,64,Kermut (random),4.0,64.693275154
+ladder_a_480,P10,64,Zero-shot ESM-2 650M,6.0,24.5379876797
+ladder_a_480,P10,64,Zero-shot SaProt-650M,5.0,26.3956622177
+ladder_a_480,P10,96,EVOLVEpro (ESM-2 15B),2.0,77.5438483915
+ladder_a_480,P10,96,EvolveRank (SaProt-1.3B),1.0,87.6711156742
+ladder_a_480,P10,96,Kermut,3.0,74.0648528405
+ladder_a_480,P10,96,Kermut (random),4.0,57.1162731006
+ladder_a_480,P10,96,Zero-shot ESM-2 650M,6.0,22.612936345
+ladder_a_480,P10,96,Zero-shot SaProt-650M,5.0,24.4032340862
+ladder_a_480,P5,8,EVOLVEpro (ESM-2 15B),2.0,99.3788501027
+ladder_a_480,P5,8,EvolveRank (SaProt-1.3B),1.0,99.9075975359
+ladder_a_480,P5,8,Kermut,3.0,90.8162217659
+ladder_a_480,P5,8,Kermut (random),4.0,69.2864476386
+ladder_a_480,P5,8,Zero-shot ESM-2 650M,6.0,19.9178644764
+ladder_a_480,P5,8,Zero-shot SaProt-650M,5.0,22.8439425051
+ladder_a_480,P5,16,EVOLVEpro (ESM-2 15B),2.0,97.7797741273
+ladder_a_480,P5,16,EvolveRank (SaProt-1.3B),1.0,99.817761807
+ladder_a_480,P5,16,Kermut,3.0,87.2433264887
+ladder_a_480,P5,16,Kermut (random),4.0,65.0256673511
+ladder_a_480,P5,16,Zero-shot ESM-2 650M,6.0,17.9928131417
+ladder_a_480,P5,16,Zero-shot SaProt-650M,5.0,19.6226899384
+ladder_a_480,P5,32,EVOLVEpro (ESM-2 15B),2.0,89.1863449692
+ladder_a_480,P5,32,EvolveRank (SaProt-1.3B),1.0,98.5844455852
+ladder_a_480,P5,32,Kermut,3.0,79.4192761807
+ladder_a_480,P5,32,Kermut (random),4.0,57.0206622177
+ladder_a_480,P5,32,Zero-shot ESM-2 650M,6.0,15.625
+ladder_a_480,P5,32,Zero-shot SaProt-650M,5.0,17.2356262834
+ladder_a_480,P5,64,EVOLVEpro (ESM-2 15B),2.0,62.2054671458
+ladder_a_480,P5,64,EvolveRank (SaProt-1.3B),1.0,72.511550308
+ladder_a_480,P5,64,Kermut,3.0,59.7266427105
+ladder_a_480,P5,64,Kermut (random),4.0,43.1724845996
+ladder_a_480,P5,64,Zero-shot ESM-2 650M,6.0,13.5106519507
+ladder_a_480,P5,64,Zero-shot SaProt-650M,5.0,14.7041837782
+ladder_a_480,P5,96,EVOLVEpro (ESM-2 15B),3.0,44.4430184805
+ladder_a_480,P5,96,EvolveRank (SaProt-1.3B),1.0,50.1850188227
+ladder_a_480,P5,96,Kermut,2.0,45.1311173854
+ladder_a_480,P5,96,Kermut (random),4.0,34.4902891855
+ladder_a_480,P5,96,Zero-shot ESM-2 650M,6.0,12.2005475702
+ladder_a_480,P5,96,Zero-shot SaProt-650M,5.0,13.1374058864
+ladder_a_480,P1,8,EVOLVEpro (ESM-2 15B),2.0,73.9271047228
+ladder_a_480,P1,8,EvolveRank (SaProt-1.3B),1.0,92.5539014374
+ladder_a_480,P1,8,Kermut,3.0,63.6165297741
+ladder_a_480,P1,8,Kermut (random),4.0,39.0374743326
+ladder_a_480,P1,8,Zero-shot ESM-2 650M,6.0,6.339835729
+ladder_a_480,P1,8,Zero-shot SaProt-650M,5.0,7.6745379877
+ladder_a_480,P1,16,EVOLVEpro (ESM-2 15B),2.0,49.0580082136
+ladder_a_480,P1,16,EvolveRank (SaProt-1.3B),1.0,60.5749486653
+ladder_a_480,P1,16,Kermut,3.0,44.9730492813
+ladder_a_480,P1,16,Kermut (random),4.0,28.0595482546
+ladder_a_480,P1,16,Zero-shot ESM-2 650M,6.0,5.3259753593
+ladder_a_480,P1,16,Zero-shot SaProt-650M,5.0,6.1986652977
+ladder_a_480,P1,32,EVOLVEpro (ESM-2 15B),2.0,27.7322895277
+ladder_a_480,P1,32,EvolveRank (SaProt-1.3B),1.0,31.4566221766
+ladder_a_480,P1,32,Kermut,3.0,26.8910420945
+ladder_a_480,P1,32,Kermut (random),4.0,18.3059548255
+ladder_a_480,P1,32,Zero-shot ESM-2 650M,6.0,4.1709445585
+ladder_a_480,P1,32,Zero-shot SaProt-650M,5.0,4.9602156057
+ladder_a_480,P1,64,EVOLVEpro (ESM-2 15B),3.0,14.5331750513
+ladder_a_480,P1,64,EvolveRank (SaProt-1.3B),1.0,15.9763218686
+ladder_a_480,P1,64,Kermut,2.0,15.0465220739
+ladder_a_480,P1,64,Kermut (random),4.0,11.3504235113
+ladder_a_480,P1,64,Zero-shot ESM-2 650M,6.0,3.3752566735
+ladder_a_480,P1,64,Zero-shot SaProt-650M,5.0,3.8340605749
+ladder_a_480,P1,96,EVOLVEpro (ESM-2 15B),3.0,9.8545516769
+ladder_a_480,P1,96,EvolveRank (SaProt-1.3B),1.0,10.7683093771
+ladder_a_480,P1,96,Kermut,2.0,10.5441478439
+ladder_a_480,P1,96,Kermut (random),4.0,8.4764288159
+ladder_a_480,P1,96,Zero-shot ESM-2 650M,6.0,2.8961327858
+ladder_a_480,P1,96,Zero-shot SaProt-650M,5.0,3.2319472964
+ladder_a_480,Recall,8,EVOLVEpro (ESM-2 15B),2.0,53.5035934292
+ladder_a_480,Recall,8,EvolveRank (SaProt-1.3B),1.0,71.5400410678
+ladder_a_480,Recall,8,Kermut,3.0,48.06724846
+ladder_a_480,Recall,8,Kermut (random),4.0,30.1617043121
+ladder_a_480,Recall,8,Zero-shot ESM-2 650M,6.0,4.4917864476
+ladder_a_480,Recall,8,Zero-shot SaProt-650M,5.0,5.4671457906
+ladder_a_480,Recall,16,EVOLVEpro (ESM-2 15B),2.0,57.9966632444
+ladder_a_480,Recall,16,EvolveRank (SaProt-1.3B),1.0,73.2559034908
+ladder_a_480,Recall,16,Kermut,3.0,53.5189938398
+ladder_a_480,Recall,16,Kermut (random),4.0,35.6095995893
+ladder_a_480,Recall,16,Zero-shot ESM-2 650M,6.0,6.6863449692
+ladder_a_480,Recall,16,Zero-shot SaProt-650M,5.0,7.7002053388
+ladder_a_480,Recall,32,EVOLVEpro (ESM-2 15B),2.0,61.4052874743
+ladder_a_480,Recall,32,EvolveRank (SaProt-1.3B),1.0,74.1510523614
+ladder_a_480,Recall,32,Kermut,3.0,57.6142197125
+ladder_a_480,Recall,32,Kermut (random),4.0,40.7982546201
+ladder_a_480,Recall,32,Zero-shot ESM-2 650M,6.0,9.3493326489
+ladder_a_480,Recall,32,Zero-shot SaProt-650M,5.0,10.5877823409
+ladder_a_480,Recall,64,EVOLVEpro (ESM-2 15B),2.0,63.2895918891
+ladder_a_480,Recall,64,EvolveRank (SaProt-1.3B),1.0,74.3891170431
+ladder_a_480,Recall,64,Kermut,3.0,60.8370764887
+ladder_a_480,Recall,64,Kermut (random),4.0,46.0138603696
+ladder_a_480,Recall,64,Zero-shot ESM-2 650M,6.0,14.5277207392
+ladder_a_480,Recall,64,Zero-shot SaProt-650M,5.0,15.9265913758
+ladder_a_480,Recall,96,EVOLVEpro (ESM-2 15B),2.0,64.3572467488
+ladder_a_480,Recall,96,EvolveRank (SaProt-1.3B),1.0,74.2543634497
+ladder_a_480,Recall,96,Kermut,3.0,63.1551591376
+ladder_a_480,Recall,96,Kermut (random),4.0,49.8896303901
+ladder_a_480,Recall,96,Zero-shot ESM-2 650M,6.0,18.8419746749
+ladder_a_480,Recall,96,Zero-shot SaProt-650M,5.0,20.3178473648
+ladder_a_480,FoundTop1,8,EVOLVEpro (ESM-2 15B),2.0,64.4147843943
+ladder_a_480,FoundTop1,8,EvolveRank (SaProt-1.3B),1.0,73.839835729
+ladder_a_480,FoundTop1,8,Kermut,3.0,55.954825462
+ladder_a_480,FoundTop1,8,Kermut (random),4.0,37.9466119097
+ladder_a_480,FoundTop1,8,Zero-shot ESM-2 650M,6.0,5.1334702259
+ladder_a_480,FoundTop1,8,Zero-shot SaProt-650M,5.0,5.3388090349
+ladder_a_480,FoundTop1,16,EVOLVEpro (ESM-2 15B),2.0,66.81724846
+ladder_a_480,FoundTop1,16,EvolveRank (SaProt-1.3B),1.0,73.8809034908
+ladder_a_480,FoundTop1,16,Kermut,3.0,60.9240246407
+ladder_a_480,FoundTop1,16,Kermut (random),4.0,44.5379876797
+ladder_a_480,FoundTop1,16,Zero-shot ESM-2 650M,6.0,7.8028747433
+ladder_a_480,FoundTop1,16,Zero-shot SaProt-650M,5.0,8.8295687885
+ladder_a_480,FoundTop1,32,EVOLVEpro (ESM-2 15B),2.0,67.5154004107
+ladder_a_480,FoundTop1,32,EvolveRank (SaProt-1.3B),1.0,73.9014373717
+ladder_a_480,FoundTop1,32,Kermut,3.0,64.7843942505
+ladder_a_480,FoundTop1,32,Kermut (random),4.0,51.1909650924
+ladder_a_480,FoundTop1,32,Zero-shot ESM-2 650M,6.0,10.8829568789
+ladder_a_480,FoundTop1,32,Zero-shot SaProt-650M,5.0,12.7310061602
+ladder_a_480,FoundTop1,64,EVOLVEpro (ESM-2 15B),3.0,67.8850102669
+ladder_a_480,FoundTop1,64,EvolveRank (SaProt-1.3B),1.0,74.1067761807
+ladder_a_480,FoundTop1,64,Kermut,2.0,67.9466119097
+ladder_a_480,FoundTop1,64,Kermut (random),4.0,57.6386036961
+ladder_a_480,FoundTop1,64,Zero-shot ESM-2 650M,6.0,17.864476386
+ladder_a_480,FoundTop1,64,Zero-shot SaProt-650M,5.0,20.5338809035
+ladder_a_480,FoundTop1,96,EVOLVEpro (ESM-2 15B),3.0,68.0492813142
+ladder_a_480,FoundTop1,96,EvolveRank (SaProt-1.3B),1.0,74.250513347
+ladder_a_480,FoundTop1,96,Kermut,2.0,69.0554414784
+ladder_a_480,FoundTop1,96,Kermut (random),4.0,61.5811088296
+ladder_a_480,FoundTop1,96,Zero-shot ESM-2 650M,6.0,21.7659137577
+ladder_a_480,FoundTop1,96,Zero-shot SaProt-650M,5.0,25.0513347023
+ladder_a_480,UniqPos,8,EVOLVEpro (ESM-2 15B),2.0,4.3716632444
+ladder_a_480,UniqPos,8,EvolveRank (SaProt-1.3B),1.0,5.2260780287
+ladder_a_480,UniqPos,8,Kermut,3.0,3.858110883
+ladder_a_480,UniqPos,8,Kermut (random),4.0,3.3147843943
+ladder_a_480,UniqPos,8,Zero-shot ESM-2 650M,6.0,1.8069815195
+ladder_a_480,UniqPos,8,Zero-shot SaProt-650M,5.0,1.9240246407
+ladder_a_480,UniqPos,16,EVOLVEpro (ESM-2 15B),2.0,7.3958932238
+ladder_a_480,UniqPos,16,EvolveRank (SaProt-1.3B),1.0,8.8928131417
+ladder_a_480,UniqPos,16,Kermut,3.0,6.3905544148
+ladder_a_480,UniqPos,16,Kermut (random),4.0,5.5328542094
+ladder_a_480,UniqPos,16,Zero-shot ESM-2 650M,6.0,3.0287474333
+ladder_a_480,UniqPos,16,Zero-shot SaProt-650M,5.0,3.1889117043
+ladder_a_480,UniqPos,32,EVOLVEpro (ESM-2 15B),2.0,12.5242299795
+ladder_a_480,UniqPos,32,EvolveRank (SaProt-1.3B),1.0,14.9127310062
+ladder_a_480,UniqPos,32,Kermut,3.0,10.6638603696
+ladder_a_480,UniqPos,32,Kermut (random),4.0,9.1759753593
+ladder_a_480,UniqPos,32,Zero-shot ESM-2 650M,6.0,5.0041067762
+ladder_a_480,UniqPos,32,Zero-shot SaProt-650M,5.0,5.4004106776
+ladder_a_480,UniqPos,64,EVOLVEpro (ESM-2 15B),2.0,20.1470225873
+ladder_a_480,UniqPos,64,EvolveRank (SaProt-1.3B),1.0,23.8753593429
+ladder_a_480,UniqPos,64,Kermut,3.0,17.045174538
+ladder_a_480,UniqPos,64,Kermut (random),4.0,14.6102669405
+ladder_a_480,UniqPos,64,Zero-shot ESM-2 650M,6.0,8.2587268994
+ladder_a_480,UniqPos,64,Zero-shot SaProt-650M,5.0,8.7885010267
+ladder_a_480,UniqPos,96,EVOLVEpro (ESM-2 15B),2.0,24.5722792608
+ladder_a_480,UniqPos,96,EvolveRank (SaProt-1.3B),1.0,28.568788501
+ladder_a_480,UniqPos,96,Kermut,3.0,21.1782340862
+ladder_a_480,UniqPos,96,Kermut (random),4.0,18.4024640657
+ladder_a_480,UniqPos,96,Zero-shot ESM-2 650M,6.0,10.7864476386
+ladder_a_480,UniqPos,96,Zero-shot SaProt-650M,5.0,11.5790554415
+ladder_b_all,P10,4,Additive regression,4.0,54.0340909091
+ladder_b_all,P10,4,EVOLVEpro (ESM-2 15B),7.0,52.2159090909
+ladder_b_all,P10,4,EvolveRank (ESM-2 15B),3.0,55.3409090909
+ladder_b_all,P10,4,EvolveRank (SaProt-650M),5.0,53.5227272727
+ladder_b_all,P10,4,Kermut,2.0,56.5909090909
+ladder_b_all,P10,4,Kermut + EvolveRank (ESM-2 15B),1.0,57.2727272727
+ladder_b_all,P10,4,MULTI-evolve,6.0,52.8977272727
+ladder_b_all,P10,8,Additive regression,4.0,48.9488636364
+ladder_b_all,P10,8,EVOLVEpro (ESM-2 15B),7.0,45.9659090909
+ladder_b_all,P10,8,EvolveRank (ESM-2 15B),3.0,49.4034090909
+ladder_b_all,P10,8,EvolveRank (SaProt-650M),6.0,48.3238636364
+ladder_b_all,P10,8,Kermut,2.0,50.0284090909
+ladder_b_all,P10,8,Kermut + EvolveRank (ESM-2 15B),1.0,50.9375
+ladder_b_all,P10,8,MULTI-evolve,5.0,48.4943181818
+ladder_b_all,P10,16,Additive regression,4.0,40.0
+ladder_b_all,P10,16,EVOLVEpro (ESM-2 15B),7.0,37.2301136364
+ladder_b_all,P10,16,EvolveRank (ESM-2 15B),6.0,39.7585227273
+ladder_b_all,P10,16,EvolveRank (SaProt-650M),3.0,40.0426136364
+ladder_b_all,P10,16,Kermut,2.0,41.2642045455
+ladder_b_all,P10,16,Kermut + EvolveRank (ESM-2 15B),1.0,41.875
+ladder_b_all,P10,16,MULTI-evolve,5.0,39.8863636364
+ladder_b_all,P5,4,Additive regression,3.0,41.5909090909
+ladder_b_all,P5,4,EVOLVEpro (ESM-2 15B),7.0,38.3522727273
+ladder_b_all,P5,4,EvolveRank (ESM-2 15B),4.0,40.5681818182
+ladder_b_all,P5,4,EvolveRank (SaProt-650M),5.0,40.3409090909
+ladder_b_all,P5,4,Kermut,1.0,43.8068181818
+ladder_b_all,P5,4,Kermut + EvolveRank (ESM-2 15B),2.0,43.4659090909
+ladder_b_all,P5,4,MULTI-evolve,6.0,39.9431818182
+ladder_b_all,P5,8,Additive regression,3.0,34.6875
+ladder_b_all,P5,8,EVOLVEpro (ESM-2 15B),7.0,31.5340909091
+ladder_b_all,P5,8,EvolveRank (ESM-2 15B),5.0,34.2613636364
+ladder_b_all,P5,8,EvolveRank (SaProt-650M),4.0,34.5170454545
+ladder_b_all,P5,8,Kermut,2.0,35.3409090909
+ladder_b_all,P5,8,Kermut + EvolveRank (ESM-2 15B),1.0,36.0511363636
+ladder_b_all,P5,8,MULTI-evolve,6.0,33.6363636364
+ladder_b_all,P5,16,Additive regression,3.0,25.2840909091
+ladder_b_all,P5,16,EVOLVEpro (ESM-2 15B),7.0,23.2954545455
+ladder_b_all,P5,16,EvolveRank (ESM-2 15B),6.0,24.7727272727
+ladder_b_all,P5,16,EvolveRank (SaProt-650M),4.0,25.2272727273
+ladder_b_all,P5,16,Kermut,2.0,25.9801136364
+ladder_b_all,P5,16,Kermut + EvolveRank (ESM-2 15B),1.0,26.6193181818
+ladder_b_all,P5,16,MULTI-evolve,5.0,24.8721590909
+ladder_b_all,P1,4,Additive regression,3.0,18.6931818182
+ladder_b_all,P1,4,EVOLVEpro (ESM-2 15B),7.0,16.0795454545
+ladder_b_all,P1,4,EvolveRank (ESM-2 15B),5.0,17.2159090909
+ladder_b_all,P1,4,EvolveRank (SaProt-650M),6.0,16.875
+ladder_b_all,P1,4,Kermut,2.0,18.8636363636
+ladder_b_all,P1,4,Kermut + EvolveRank (ESM-2 15B),1.0,19.375
+ladder_b_all,P1,4,MULTI-evolve,4.0,17.8977272727
+ladder_b_all,P1,8,Additive regression,3.0,12.6988636364
+ladder_b_all,P1,8,EVOLVEpro (ESM-2 15B),7.0,11.0511363636
+ladder_b_all,P1,8,EvolveRank (ESM-2 15B),6.0,12.1306818182
+ladder_b_all,P1,8,EvolveRank (SaProt-650M),4.0,12.3011363636
+ladder_b_all,P1,8,Kermut,2.0,12.9261363636
+ladder_b_all,P1,8,Kermut + EvolveRank (ESM-2 15B),1.0,13.2102272727
+ladder_b_all,P1,8,MULTI-evolve,4.0,12.3011363636
+ladder_b_all,P1,16,Additive regression,3.0,7.9829545455
+ladder_b_all,P1,16,EVOLVEpro (ESM-2 15B),7.0,7.2159090909
+ladder_b_all,P1,16,EvolveRank (ESM-2 15B),6.0,7.6846590909
+ladder_b_all,P1,16,EvolveRank (SaProt-650M),4.0,7.96875
+ladder_b_all,P1,16,Kermut,2.0,8.2244318182
+ladder_b_all,P1,16,Kermut + EvolveRank (ESM-2 15B),1.0,8.2954545455
+ladder_b_all,P1,16,MULTI-evolve,5.0,7.8693181818
+ladder_b_all,Recall,4,Additive regression,3.0,28.75
+ladder_b_all,Recall,4,EVOLVEpro (ESM-2 15B),7.0,24.6590909091
+ladder_b_all,Recall,4,EvolveRank (ESM-2 15B),5.0,26.4772727273
+ladder_b_all,Recall,4,EvolveRank (SaProt-650M),6.0,26.3068181818
+ladder_b_all,Recall,4,Kermut,1.0,29.5454545455
+ladder_b_all,Recall,4,Kermut + EvolveRank (ESM-2 15B),2.0,29.2045454545
+ladder_b_all,Recall,4,MULTI-evolve,4.0,28.5227272727
+ladder_b_all,Recall,8,Additive regression,3.0,34.375
+ladder_b_all,Recall,8,EVOLVEpro (ESM-2 15B),7.0,30.7102272727
+ladder_b_all,Recall,8,EvolveRank (ESM-2 15B),5.0,33.75
+ladder_b_all,Recall,8,EvolveRank (SaProt-650M),6.0,32.6704545455
+ladder_b_all,Recall,8,Kermut,2.0,35.2840909091
+ladder_b_all,Recall,8,Kermut + EvolveRank (ESM-2 15B),1.0,35.4261363636
+ladder_b_all,Recall,8,MULTI-evolve,4.0,34.1477272727
+ladder_b_all,Recall,16,Additive regression,4.0,41.1505681818
+ladder_b_all,Recall,16,EVOLVEpro (ESM-2 15B),7.0,37.2585227273
+ladder_b_all,Recall,16,EvolveRank (ESM-2 15B),5.0,40.5113636364
+ladder_b_all,Recall,16,EvolveRank (SaProt-650M),6.0,40.3125
+ladder_b_all,Recall,16,Kermut,2.0,42.1164772727
+ladder_b_all,Recall,16,Kermut + EvolveRank (ESM-2 15B),1.0,42.9545454545
+ladder_b_all,Recall,16,MULTI-evolve,3.0,41.2357954545
+ladder_b_all,FoundTop1,4,Additive regression,2.0,39.7727272727
+ladder_b_all,FoundTop1,4,EVOLVEpro (ESM-2 15B),5.0,33.1818181818
+ladder_b_all,FoundTop1,4,EvolveRank (ESM-2 15B),7.0,32.9545454545
+ladder_b_all,FoundTop1,4,EvolveRank (SaProt-650M),5.0,33.1818181818
+ladder_b_all,FoundTop1,4,Kermut,3.0,39.3181818182
+ladder_b_all,FoundTop1,4,Kermut + EvolveRank (ESM-2 15B),1.0,40.2272727273
+ladder_b_all,FoundTop1,4,MULTI-evolve,4.0,38.8636363636
+ladder_b_all,FoundTop1,8,Additive regression,2.0,49.7727272727
+ladder_b_all,FoundTop1,8,EVOLVEpro (ESM-2 15B),7.0,43.6363636364
+ladder_b_all,FoundTop1,8,EvolveRank (ESM-2 15B),6.0,44.0909090909
+ladder_b_all,FoundTop1,8,EvolveRank (SaProt-650M),5.0,46.3636363636
+ladder_b_all,FoundTop1,8,Kermut,3.0,49.0909090909
+ladder_b_all,FoundTop1,8,Kermut + EvolveRank (ESM-2 15B),1.0,50.0
+ladder_b_all,FoundTop1,8,MULTI-evolve,4.0,47.0454545455
+ladder_b_all,FoundTop1,16,Additive regression,4.0,57.9545454545
+ladder_b_all,FoundTop1,16,EVOLVEpro (ESM-2 15B),7.0,54.3181818182
+ladder_b_all,FoundTop1,16,EvolveRank (ESM-2 15B),6.0,56.8181818182
+ladder_b_all,FoundTop1,16,EvolveRank (SaProt-650M),4.0,57.9545454545
+ladder_b_all,FoundTop1,16,Kermut,2.0,59.0909090909
+ladder_b_all,FoundTop1,16,Kermut + EvolveRank (ESM-2 15B),1.0,59.5454545455
+ladder_b_all,FoundTop1,16,MULTI-evolve,3.0,58.8636363636
+ladder_b_additive,P10,4,Additive regression,3.0,69.8863636364
+ladder_b_additive,P10,4,EVOLVEpro (ESM-2 15B),7.0,63.2954545455
+ladder_b_additive,P10,4,EvolveRank (ESM-2 15B),4.0,67.8409090909
+ladder_b_additive,P10,4,EvolveRank (SaProt-650M),6.0,65.5681818182
+ladder_b_additive,P10,4,Kermut,1.0,73.1818181818
+ladder_b_additive,P10,4,Kermut + EvolveRank (ESM-2 15B),2.0,71.7045454545
+ladder_b_additive,P10,4,MULTI-evolve,5.0,67.1590909091
+ladder_b_additive,P10,8,Additive regression,3.0,64.0909090909
+ladder_b_additive,P10,8,EVOLVEpro (ESM-2 15B),7.0,56.0227272727
+ladder_b_additive,P10,8,EvolveRank (ESM-2 15B),6.0,59.7727272727
+ladder_b_additive,P10,8,EvolveRank (SaProt-650M),5.0,60.2272727273
+ladder_b_additive,P10,8,Kermut,1.0,65.7954545455
+ladder_b_additive,P10,8,Kermut + EvolveRank (ESM-2 15B),2.0,64.4886363636
+ladder_b_additive,P10,8,MULTI-evolve,4.0,62.6704545455
+ladder_b_additive,P10,16,Additive regression,3.0,52.4147727273
+ladder_b_additive,P10,16,EVOLVEpro (ESM-2 15B),7.0,45.8522727273
+ladder_b_additive,P10,16,EvolveRank (ESM-2 15B),6.0,48.75
+ladder_b_additive,P10,16,EvolveRank (SaProt-650M),5.0,50.1420454545
+ladder_b_additive,P10,16,Kermut,1.0,54.2045454545
+ladder_b_additive,P10,16,Kermut + EvolveRank (ESM-2 15B),2.0,53.4943181818
+ladder_b_additive,P10,16,MULTI-evolve,4.0,51.7613636364
+ladder_b_additive,P5,4,Additive regression,3.0,53.1818181818
+ladder_b_additive,P5,4,EVOLVEpro (ESM-2 15B),7.0,45.2272727273
+ladder_b_additive,P5,4,EvolveRank (ESM-2 15B),6.0,49.0909090909
+ladder_b_additive,P5,4,EvolveRank (SaProt-650M),5.0,50.4545454545
+ladder_b_additive,P5,4,Kermut,1.0,57.2727272727
+ladder_b_additive,P5,4,Kermut + EvolveRank (ESM-2 15B),2.0,55.0
+ladder_b_additive,P5,4,MULTI-evolve,4.0,50.6818181818
+ladder_b_additive,P5,8,Additive regression,3.0,44.8295454545
+ladder_b_additive,P5,8,EVOLVEpro (ESM-2 15B),7.0,38.0681818182
+ladder_b_additive,P5,8,EvolveRank (ESM-2 15B),6.0,41.0795454545
+ladder_b_additive,P5,8,EvolveRank (SaProt-650M),4.0,43.5227272727
+ladder_b_additive,P5,8,Kermut,1.0,46.4772727273
+ladder_b_additive,P5,8,Kermut + EvolveRank (ESM-2 15B),2.0,45.2840909091
+ladder_b_additive,P5,8,MULTI-evolve,5.0,43.2386363636
+ladder_b_additive,P5,16,Additive regression,3.0,32.9545454545
+ladder_b_additive,P5,16,EVOLVEpro (ESM-2 15B),7.0,28.5795454545
+ladder_b_additive,P5,16,EvolveRank (ESM-2 15B),6.0,30.2272727273
+ladder_b_additive,P5,16,EvolveRank (SaProt-650M),5.0,31.7897727273
+ladder_b_additive,P5,16,Kermut,1.0,34.4034090909
+ladder_b_additive,P5,16,Kermut + EvolveRank (ESM-2 15B),2.0,33.8920454545
+ladder_b_additive,P5,16,MULTI-evolve,4.0,32.2443181818
+ladder_b_additive,P1,4,Additive regression,3.0,22.9545454545
+ladder_b_additive,P1,4,EVOLVEpro (ESM-2 15B),7.0,17.6136363636
+ladder_b_additive,P1,4,EvolveRank (ESM-2 15B),5.0,19.8863636364
+ladder_b_additive,P1,4,EvolveRank (SaProt-650M),5.0,19.8863636364
+ladder_b_additive,P1,4,Kermut,2.0,23.4090909091
+ladder_b_additive,P1,4,Kermut + EvolveRank (ESM-2 15B),1.0,24.2045454545
+ladder_b_additive,P1,4,MULTI-evolve,4.0,22.5
+ladder_b_additive,P1,8,Additive regression,3.0,15.7386363636
+ladder_b_additive,P1,8,EVOLVEpro (ESM-2 15B),7.0,12.4431818182
+ladder_b_additive,P1,8,EvolveRank (ESM-2 15B),6.0,14.0909090909
+ladder_b_additive,P1,8,EvolveRank (SaProt-650M),5.0,15.0
+ladder_b_additive,P1,8,Kermut,1.0,16.3068181818
+ladder_b_additive,P1,8,Kermut + EvolveRank (ESM-2 15B),1.0,16.3068181818
+ladder_b_additive,P1,8,MULTI-evolve,4.0,15.2840909091
+ladder_b_additive,P1,16,Additive regression,3.0,10.0284090909
+ladder_b_additive,P1,16,EVOLVEpro (ESM-2 15B),7.0,8.4090909091
+ladder_b_additive,P1,16,EvolveRank (ESM-2 15B),6.0,8.9772727273
+ladder_b_additive,P1,16,EvolveRank (SaProt-650M),4.0,9.8863636364
+ladder_b_additive,P1,16,Kermut,1.0,10.4829545455
+ladder_b_additive,P1,16,Kermut + EvolveRank (ESM-2 15B),2.0,10.2840909091
+ladder_b_additive,P1,16,MULTI-evolve,5.0,9.8579545455
+ladder_b_additive,Recall,4,Additive regression,2.0,35.4545454545
+ladder_b_additive,Recall,4,EVOLVEpro (ESM-2 15B),7.0,27.3863636364
+ladder_b_additive,Recall,4,EvolveRank (ESM-2 15B),6.0,30.3409090909
+ladder_b_additive,Recall,4,EvolveRank (SaProt-650M),5.0,31.7045454545
+ladder_b_additive,Recall,4,Kermut,1.0,36.7045454545
+ladder_b_additive,Recall,4,Kermut + EvolveRank (ESM-2 15B),2.0,35.4545454545
+ladder_b_additive,Recall,4,MULTI-evolve,4.0,35.3409090909
+ladder_b_additive,Recall,8,Additive regression,3.0,43.3522727273
+ladder_b_additive,Recall,8,EVOLVEpro (ESM-2 15B),7.0,35.625
+ladder_b_additive,Recall,8,EvolveRank (ESM-2 15B),6.0,40.3977272727
+ladder_b_additive,Recall,8,EvolveRank (SaProt-650M),5.0,40.625
+ladder_b_additive,Recall,8,Kermut,1.0,45.3977272727
+ladder_b_additive,Recall,8,Kermut + EvolveRank (ESM-2 15B),2.0,43.9772727273
+ladder_b_additive,Recall,8,MULTI-evolve,4.0,42.8409090909
+ladder_b_additive,Recall,16,Additive regression,3.0,51.7613636364
+ladder_b_additive,Recall,16,EVOLVEpro (ESM-2 15B),7.0,43.9772727273
+ladder_b_additive,Recall,16,EvolveRank (ESM-2 15B),6.0,47.8977272727
+ladder_b_additive,Recall,16,EvolveRank (SaProt-650M),5.0,48.6363636364
+ladder_b_additive,Recall,16,Kermut,1.0,53.6647727273
+ladder_b_additive,Recall,16,Kermut + EvolveRank (ESM-2 15B),2.0,53.3522727273
+ladder_b_additive,Recall,16,MULTI-evolve,4.0,51.3636363636
+ladder_b_additive,FoundTop1,4,Additive regression,3.0,45.4545454545
+ladder_b_additive,FoundTop1,4,EVOLVEpro (ESM-2 15B),7.0,33.1818181818
+ladder_b_additive,FoundTop1,4,EvolveRank (ESM-2 15B),6.0,36.3636363636
+ladder_b_additive,FoundTop1,4,EvolveRank (SaProt-650M),5.0,40.4545454545
+ladder_b_additive,FoundTop1,4,Kermut,3.0,45.4545454545
+ladder_b_additive,FoundTop1,4,Kermut + EvolveRank (ESM-2 15B),1.0,47.7272727273
+ladder_b_additive,FoundTop1,4,MULTI-evolve,2.0,47.2727272727
+ladder_b_additive,FoundTop1,8,Additive regression,1.0,59.0909090909
+ladder_b_additive,FoundTop1,8,EVOLVEpro (ESM-2 15B),7.0,47.2727272727
+ladder_b_additive,FoundTop1,8,EvolveRank (ESM-2 15B),6.0,49.5454545455
+ladder_b_additive,FoundTop1,8,EvolveRank (SaProt-650M),5.0,55.4545454545
+ladder_b_additive,FoundTop1,8,Kermut,1.0,59.0909090909
+ladder_b_additive,FoundTop1,8,Kermut + EvolveRank (ESM-2 15B),3.0,58.6363636364
+ladder_b_additive,FoundTop1,8,MULTI-evolve,4.0,55.9090909091
+ladder_b_additive,FoundTop1,16,Additive regression,4.0,69.5454545455
+ladder_b_additive,FoundTop1,16,EVOLVEpro (ESM-2 15B),7.0,59.5454545455
+ladder_b_additive,FoundTop1,16,EvolveRank (ESM-2 15B),6.0,61.3636363636
+ladder_b_additive,FoundTop1,16,EvolveRank (SaProt-650M),5.0,68.1818181818
+ladder_b_additive,FoundTop1,16,Kermut,1.0,70.4545454545
+ladder_b_additive,FoundTop1,16,Kermut + EvolveRank (ESM-2 15B),2.0,70.0
+ladder_b_additive,FoundTop1,16,MULTI-evolve,2.0,70.0
+ladder_b_epistatic,P10,4,Additive regression,7.0,38.1818181818
+ladder_b_epistatic,P10,4,EVOLVEpro (ESM-2 15B),4.0,41.1363636364
+ladder_b_epistatic,P10,4,EvolveRank (ESM-2 15B),1.0,42.8409090909
+ladder_b_epistatic,P10,4,EvolveRank (SaProt-650M),3.0,41.4772727273
+ladder_b_epistatic,P10,4,Kermut,5.0,40.0
+ladder_b_epistatic,P10,4,Kermut + EvolveRank (ESM-2 15B),1.0,42.8409090909
+ladder_b_epistatic,P10,4,MULTI-evolve,6.0,38.6363636364
+ladder_b_epistatic,P10,8,Additive regression,7.0,33.8068181818
+ladder_b_epistatic,P10,8,EVOLVEpro (ESM-2 15B),4.0,35.9090909091
+ladder_b_epistatic,P10,8,EvolveRank (ESM-2 15B),1.0,39.0340909091
+ladder_b_epistatic,P10,8,EvolveRank (SaProt-650M),3.0,36.4204545455
+ladder_b_epistatic,P10,8,Kermut,6.0,34.2613636364
+ladder_b_epistatic,P10,8,Kermut + EvolveRank (ESM-2 15B),2.0,37.3863636364
+ladder_b_epistatic,P10,8,MULTI-evolve,5.0,34.3181818182
+ladder_b_epistatic,P10,16,Additive regression,7.0,27.5852272727
+ladder_b_epistatic,P10,16,EVOLVEpro (ESM-2 15B),4.0,28.6079545455
+ladder_b_epistatic,P10,16,EvolveRank (ESM-2 15B),1.0,30.7670454545
+ladder_b_epistatic,P10,16,EvolveRank (SaProt-650M),3.0,29.9431818182
+ladder_b_epistatic,P10,16,Kermut,5.0,28.3238636364
+ladder_b_epistatic,P10,16,Kermut + EvolveRank (ESM-2 15B),2.0,30.2556818182
+ladder_b_epistatic,P10,16,MULTI-evolve,6.0,28.0113636364
+ladder_b_epistatic,P5,4,Additive regression,6.0,30.0
+ladder_b_epistatic,P5,4,EVOLVEpro (ESM-2 15B),3.0,31.4772727273
+ladder_b_epistatic,P5,4,EvolveRank (ESM-2 15B),1.0,32.0454545455
+ladder_b_epistatic,P5,4,EvolveRank (SaProt-650M),5.0,30.2272727273
+ladder_b_epistatic,P5,4,Kermut,4.0,30.3409090909
+ladder_b_epistatic,P5,4,Kermut + EvolveRank (ESM-2 15B),2.0,31.9318181818
+ladder_b_epistatic,P5,4,MULTI-evolve,7.0,29.2045454545
+ladder_b_epistatic,P5,8,Additive regression,5.0,24.5454545455
+ladder_b_epistatic,P5,8,EVOLVEpro (ESM-2 15B),4.0,25.0
+ladder_b_epistatic,P5,8,EvolveRank (ESM-2 15B),1.0,27.4431818182
+ladder_b_epistatic,P5,8,EvolveRank (SaProt-650M),3.0,25.5113636364
+ladder_b_epistatic,P5,8,Kermut,6.0,24.2045454545
+ladder_b_epistatic,P5,8,Kermut + EvolveRank (ESM-2 15B),2.0,26.8181818182
+ladder_b_epistatic,P5,8,MULTI-evolve,7.0,24.0340909091
+ladder_b_epistatic,P5,16,Additive regression,5.0,17.6136363636
+ladder_b_epistatic,P5,16,EVOLVEpro (ESM-2 15B),4.0,18.0113636364
+ladder_b_epistatic,P5,16,EvolveRank (ESM-2 15B),2.0,19.3181818182
+ladder_b_epistatic,P5,16,EvolveRank (SaProt-650M),3.0,18.6647727273
+ladder_b_epistatic,P5,16,Kermut,6.0,17.5568181818
+ladder_b_epistatic,P5,16,Kermut + EvolveRank (ESM-2 15B),1.0,19.3465909091
+ladder_b_epistatic,P5,16,MULTI-evolve,7.0,17.5
+ladder_b_epistatic,P1,4,Additive regression,4.0,14.4318181818
+ladder_b_epistatic,P1,4,EVOLVEpro (ESM-2 15B),1.0,14.5454545455
+ladder_b_epistatic,P1,4,EvolveRank (ESM-2 15B),1.0,14.5454545455
+ladder_b_epistatic,P1,4,EvolveRank (SaProt-650M),6.0,13.8636363636
+ladder_b_epistatic,P1,4,Kermut,5.0,14.3181818182
+ladder_b_epistatic,P1,4,Kermut + EvolveRank (ESM-2 15B),1.0,14.5454545455
+ladder_b_epistatic,P1,4,MULTI-evolve,7.0,13.2954545455
+ladder_b_epistatic,P1,8,Additive regression,3.0,9.6590909091
+ladder_b_epistatic,P1,8,EVOLVEpro (ESM-2 15B),3.0,9.6590909091
+ladder_b_epistatic,P1,8,EvolveRank (ESM-2 15B),1.0,10.1704545455
+ladder_b_epistatic,P1,8,EvolveRank (SaProt-650M),5.0,9.6022727273
+ladder_b_epistatic,P1,8,Kermut,6.0,9.5454545455
+ladder_b_epistatic,P1,8,Kermut + EvolveRank (ESM-2 15B),2.0,10.1136363636
+ladder_b_epistatic,P1,8,MULTI-evolve,7.0,9.3181818182
+ladder_b_epistatic,P1,16,Additive regression,6.0,5.9375
+ladder_b_epistatic,P1,16,EVOLVEpro (ESM-2 15B),4.0,6.0227272727
+ladder_b_epistatic,P1,16,EvolveRank (ESM-2 15B),1.0,6.3920454545
+ladder_b_epistatic,P1,16,EvolveRank (SaProt-650M),3.0,6.0511363636
+ladder_b_epistatic,P1,16,Kermut,5.0,5.9659090909
+ladder_b_epistatic,P1,16,Kermut + EvolveRank (ESM-2 15B),2.0,6.3068181818
+ladder_b_epistatic,P1,16,MULTI-evolve,7.0,5.8806818182
+ladder_b_epistatic,Recall,4,Additive regression,4.0,22.0454545455
+ladder_b_epistatic,Recall,4,EVOLVEpro (ESM-2 15B),5.0,21.9318181818
+ladder_b_epistatic,Recall,4,EvolveRank (ESM-2 15B),2.0,22.6136363636
+ladder_b_epistatic,Recall,4,EvolveRank (SaProt-650M),7.0,20.9090909091
+ladder_b_epistatic,Recall,4,Kermut,3.0,22.3863636364
+ladder_b_epistatic,Recall,4,Kermut + EvolveRank (ESM-2 15B),1.0,22.9545454545
+ladder_b_epistatic,Recall,4,MULTI-evolve,6.0,21.7045454545
+ladder_b_epistatic,Recall,8,Additive regression,5.0,25.3977272727
+ladder_b_epistatic,Recall,8,EVOLVEpro (ESM-2 15B),3.0,25.7954545455
+ladder_b_epistatic,Recall,8,EvolveRank (ESM-2 15B),1.0,27.1022727273
+ladder_b_epistatic,Recall,8,EvolveRank (SaProt-650M),7.0,24.7159090909
+ladder_b_epistatic,Recall,8,Kermut,6.0,25.1704545455
+ladder_b_epistatic,Recall,8,Kermut + EvolveRank (ESM-2 15B),2.0,26.875
+ladder_b_epistatic,Recall,8,MULTI-evolve,4.0,25.4545454545
+ladder_b_epistatic,Recall,16,Additive regression,6.0,30.5397727273
+ladder_b_epistatic,Recall,16,EVOLVEpro (ESM-2 15B),6.0,30.5397727273
+ladder_b_epistatic,Recall,16,EvolveRank (ESM-2 15B),1.0,33.125
+ladder_b_epistatic,Recall,16,EvolveRank (SaProt-650M),3.0,31.9886363636
+ladder_b_epistatic,Recall,16,Kermut,5.0,30.5681818182
+ladder_b_epistatic,Recall,16,Kermut + EvolveRank (ESM-2 15B),2.0,32.5568181818
+ladder_b_epistatic,Recall,16,MULTI-evolve,4.0,31.1079545455
+ladder_b_epistatic,FoundTop1,4,Additive regression,1.0,34.0909090909
+ladder_b_epistatic,FoundTop1,4,EVOLVEpro (ESM-2 15B),2.0,33.1818181818
+ladder_b_epistatic,FoundTop1,4,EvolveRank (ESM-2 15B),6.0,29.5454545455
+ladder_b_epistatic,FoundTop1,4,EvolveRank (SaProt-650M),7.0,25.9090909091
+ladder_b_epistatic,FoundTop1,4,Kermut,2.0,33.1818181818
+ladder_b_epistatic,FoundTop1,4,Kermut + EvolveRank (ESM-2 15B),4.0,32.7272727273
+ladder_b_epistatic,FoundTop1,4,MULTI-evolve,5.0,30.4545454545
+ladder_b_epistatic,FoundTop1,8,Additive regression,2.0,40.4545454545
+ladder_b_epistatic,FoundTop1,8,EVOLVEpro (ESM-2 15B),3.0,40.0
+ladder_b_epistatic,FoundTop1,8,EvolveRank (ESM-2 15B),5.0,38.6363636364
+ladder_b_epistatic,FoundTop1,8,EvolveRank (SaProt-650M),7.0,37.2727272727
+ladder_b_epistatic,FoundTop1,8,Kermut,4.0,39.0909090909
+ladder_b_epistatic,FoundTop1,8,Kermut + EvolveRank (ESM-2 15B),1.0,41.3636363636
+ladder_b_epistatic,FoundTop1,8,MULTI-evolve,6.0,38.1818181818
+ladder_b_epistatic,FoundTop1,16,Additive regression,7.0,46.3636363636
+ladder_b_epistatic,FoundTop1,16,EVOLVEpro (ESM-2 15B),2.0,49.0909090909
+ladder_b_epistatic,FoundTop1,16,EvolveRank (ESM-2 15B),1.0,52.2727272727
+ladder_b_epistatic,FoundTop1,16,EvolveRank (SaProt-650M),4.0,47.7272727273
+ladder_b_epistatic,FoundTop1,16,Kermut,4.0,47.7272727273
+ladder_b_epistatic,FoundTop1,16,Kermut + EvolveRank (ESM-2 15B),2.0,49.0909090909
+ladder_b_epistatic,FoundTop1,16,MULTI-evolve,4.0,47.7272727273
+lattice_80,P10,4,ALDE (boosting + greedy),11.0,85.625
+lattice_80,P10,4,EVOLVEpro (ESM-2 15B),9.0,94.7083333333
+lattice_80,P10,4,EvolveRank (ESM-2 15B),6.0,97.0
+lattice_80,P10,4,EvolveRank (ESM-2 650M),3.0,99.2916666667
+lattice_80,P10,4,"EvolveRank (ESM-2 650M), zero-shot top-16 init",1.0,100.0
+lattice_80,P10,4,EvolveRank (ESMC-6B),4.0,97.6666666667
+lattice_80,P10,4,EvolveRank (SaProt-1.3B),2.0,99.5416666667
+lattice_80,P10,4,EvolveRank (SaProt-650M),5.0,97.5833333333
+lattice_80,P10,4,Kermut,8.0,96.2083333333
+lattice_80,P10,4,Kermut + EvolveRank (ESM-2 15B),7.0,96.9166666667
+lattice_80,P10,4,Kermut without zero-shot prior,10.0,86.9166666667
+lattice_80,P10,8,ALDE (boosting + greedy),11.0,84.2291666667
+lattice_80,P10,8,EVOLVEpro (ESM-2 15B),9.0,91.375
+lattice_80,P10,8,EvolveRank (ESM-2 15B),6.0,95.0625
+lattice_80,P10,8,EvolveRank (ESM-2 650M),2.0,96.5208333333
+lattice_80,P10,8,"EvolveRank (ESM-2 650M), zero-shot top-16 init",1.0,100.0
+lattice_80,P10,8,EvolveRank (ESMC-6B),4.0,95.3541666667
+lattice_80,P10,8,EvolveRank (SaProt-1.3B),3.0,96.2291666667
+lattice_80,P10,8,EvolveRank (SaProt-650M),8.0,94.6458333333
+lattice_80,P10,8,Kermut,7.0,94.9791666667
+lattice_80,P10,8,Kermut + EvolveRank (ESM-2 15B),5.0,95.3333333333
+lattice_80,P10,8,Kermut without zero-shot prior,10.0,84.5
+lattice_80,P10,16,ALDE (boosting + greedy),10.0,82.65625
+lattice_80,P10,16,EVOLVEpro (ESM-2 15B),9.0,86.7708333333
+lattice_80,P10,16,EvolveRank (ESM-2 15B),7.0,88.8645833333
+lattice_80,P10,16,EvolveRank (ESM-2 650M),5.0,91.3125
+lattice_80,P10,16,"EvolveRank (ESM-2 650M), zero-shot top-16 init",1.0,99.8958333333
+lattice_80,P10,16,EvolveRank (ESMC-6B),4.0,91.7083333333
+lattice_80,P10,16,EvolveRank (SaProt-1.3B),8.0,88.6041666667
+lattice_80,P10,16,EvolveRank (SaProt-650M),6.0,89.6770833333
+lattice_80,P10,16,Kermut,2.0,93.8854166667
+lattice_80,P10,16,Kermut + EvolveRank (ESM-2 15B),3.0,93.7083333333
+lattice_80,P10,16,Kermut without zero-shot prior,11.0,82.5833333333
+lattice_80,P5,4,ALDE (boosting + greedy),10.0,83.375
+lattice_80,P5,4,EVOLVEpro (ESM-2 15B),9.0,91.875
+lattice_80,P5,4,EvolveRank (ESM-2 15B),8.0,91.9583333333
+lattice_80,P5,4,EvolveRank (ESM-2 650M),2.0,97.0
+lattice_80,P5,4,"EvolveRank (ESM-2 650M), zero-shot top-16 init",1.0,100.0
+lattice_80,P5,4,EvolveRank (ESMC-6B),4.0,94.9166666667
+lattice_80,P5,4,EvolveRank (SaProt-1.3B),3.0,95.7916666667
+lattice_80,P5,4,EvolveRank (SaProt-650M),7.0,92.75
+lattice_80,P5,4,Kermut,6.0,94.1666666667
+lattice_80,P5,4,Kermut + EvolveRank (ESM-2 15B),4.0,94.9166666667
+lattice_80,P5,4,Kermut without zero-shot prior,11.0,82.25
+lattice_80,P5,8,ALDE (boosting + greedy),10.0,81.0416666667
+lattice_80,P5,8,EVOLVEpro (ESM-2 15B),8.0,86.7083333333
+lattice_80,P5,8,EvolveRank (ESM-2 15B),9.0,85.6875
+lattice_80,P5,8,EvolveRank (ESM-2 650M),4.0,91.4791666667
+lattice_80,P5,8,"EvolveRank (ESM-2 650M), zero-shot top-16 init",1.0,100.0
+lattice_80,P5,8,EvolveRank (ESMC-6B),6.0,89.9583333333
+lattice_80,P5,8,EvolveRank (SaProt-1.3B),5.0,90.5833333333
+lattice_80,P5,8,EvolveRank (SaProt-650M),7.0,88.3125
+lattice_80,P5,8,Kermut,2.0,92.8541666667
+lattice_80,P5,8,Kermut + EvolveRank (ESM-2 15B),3.0,92.5625
+lattice_80,P5,8,Kermut without zero-shot prior,11.0,79.8958333333
+lattice_80,P5,16,ALDE (boosting + greedy),10.0,77.5416666667
+lattice_80,P5,16,EVOLVEpro (ESM-2 15B),7.0,82.4791666667
+lattice_80,P5,16,EvolveRank (ESM-2 15B),9.0,80.0625
+lattice_80,P5,16,EvolveRank (ESM-2 650M),4.0,85.59375
+lattice_80,P5,16,"EvolveRank (ESM-2 650M), zero-shot top-16 init",1.0,97.9166666667
+lattice_80,P5,16,EvolveRank (ESMC-6B),5.0,82.8333333333
+lattice_80,P5,16,EvolveRank (SaProt-1.3B),8.0,82.3125
+lattice_80,P5,16,EvolveRank (SaProt-650M),6.0,82.71875
+lattice_80,P5,16,Kermut,2.0,91.59375
+lattice_80,P5,16,Kermut + EvolveRank (ESM-2 15B),3.0,89.6354166667
+lattice_80,P5,16,Kermut without zero-shot prior,11.0,77.3020833333
+lattice_80,P1,4,ALDE (boosting + greedy),11.0,69.2083333333
+lattice_80,P1,4,EVOLVEpro (ESM-2 15B),9.0,73.1666666667
+lattice_80,P1,4,EvolveRank (ESM-2 15B),8.0,79.0
+lattice_80,P1,4,EvolveRank (ESM-2 650M),4.0,85.1666666667
+lattice_80,P1,4,"EvolveRank (ESM-2 650M), zero-shot top-16 init",1.0,99.5833333333
+lattice_80,P1,4,EvolveRank (ESMC-6B),7.0,79.6666666667
+lattice_80,P1,4,EvolveRank (SaProt-1.3B),5.0,80.4166666667
+lattice_80,P1,4,EvolveRank (SaProt-650M),6.0,80.2916666667
+lattice_80,P1,4,Kermut,2.0,88.9166666667
+lattice_80,P1,4,Kermut + EvolveRank (ESM-2 15B),3.0,86.375
+lattice_80,P1,4,Kermut without zero-shot prior,10.0,71.0416666667
+lattice_80,P1,8,ALDE (boosting + greedy),11.0,64.9166666667
+lattice_80,P1,8,EVOLVEpro (ESM-2 15B),9.0,69.2708333333
+lattice_80,P1,8,EvolveRank (ESM-2 15B),7.0,74.0833333333
+lattice_80,P1,8,EvolveRank (ESM-2 650M),4.0,77.7083333333
+lattice_80,P1,8,"EvolveRank (ESM-2 650M), zero-shot top-16 init",1.0,98.125
+lattice_80,P1,8,EvolveRank (ESMC-6B),6.0,74.1041666667
+lattice_80,P1,8,EvolveRank (SaProt-1.3B),8.0,73.1666666667
+lattice_80,P1,8,EvolveRank (SaProt-650M),5.0,76.2291666667
+lattice_80,P1,8,Kermut,2.0,87.0
+lattice_80,P1,8,Kermut + EvolveRank (ESM-2 15B),3.0,84.2291666667
+lattice_80,P1,8,Kermut without zero-shot prior,10.0,67.3125
+lattice_80,P1,16,ALDE (boosting + greedy),11.0,56.5208333333
+lattice_80,P1,16,EVOLVEpro (ESM-2 15B),10.0,61.6041666667
+lattice_80,P1,16,EvolveRank (ESM-2 15B),7.0,67.78125
+lattice_80,P1,16,EvolveRank (ESM-2 650M),6.0,68.2083333333
+lattice_80,P1,16,"EvolveRank (ESM-2 650M), zero-shot top-16 init",1.0,92.6041666667
+lattice_80,P1,16,EvolveRank (ESMC-6B),5.0,69.2083333333
+lattice_80,P1,16,EvolveRank (SaProt-1.3B),8.0,63.6875
+lattice_80,P1,16,EvolveRank (SaProt-650M),4.0,70.15625
+lattice_80,P1,16,Kermut,2.0,83.03125
+lattice_80,P1,16,Kermut + EvolveRank (ESM-2 15B),3.0,78.3125
+lattice_80,P1,16,Kermut without zero-shot prior,9.0,63.5625
+lattice_80,Recall,4,ALDE (boosting + greedy),11.0,12.0833333333
+lattice_80,Recall,4,EVOLVEpro (ESM-2 15B),10.0,13.5416666667
+lattice_80,Recall,4,EvolveRank (ESM-2 15B),4.0,25.375
+lattice_80,Recall,4,EvolveRank (ESM-2 650M),9.0,16.2916666667
+lattice_80,Recall,4,"EvolveRank (ESM-2 650M), zero-shot top-16 init",1.0,39.5833333333
+lattice_80,Recall,4,EvolveRank (ESMC-6B),5.0,24.7083333333
+lattice_80,Recall,4,EvolveRank (SaProt-1.3B),7.0,19.4583333333
+lattice_80,Recall,4,EvolveRank (SaProt-650M),3.0,26.25
+lattice_80,Recall,4,Kermut,6.0,21.5833333333
+lattice_80,Recall,4,Kermut + EvolveRank (ESM-2 15B),2.0,37.8333333333
+lattice_80,Recall,4,Kermut without zero-shot prior,8.0,18.7083333333
+lattice_80,Recall,8,ALDE (boosting + greedy),11.0,15.4583333333
+lattice_80,Recall,8,EVOLVEpro (ESM-2 15B),10.0,17.1458333333
+lattice_80,Recall,8,EvolveRank (ESM-2 15B),5.0,25.125
+lattice_80,Recall,8,EvolveRank (ESM-2 650M),9.0,17.5
+lattice_80,Recall,8,"EvolveRank (ESM-2 650M), zero-shot top-16 init",1.0,41.6666666667
+lattice_80,Recall,8,EvolveRank (ESMC-6B),4.0,27.0416666667
+lattice_80,Recall,8,EvolveRank (SaProt-1.3B),8.0,19.3541666667
+lattice_80,Recall,8,EvolveRank (SaProt-650M),3.0,27.375
+lattice_80,Recall,8,Kermut,6.0,23.6875
+lattice_80,Recall,8,Kermut + EvolveRank (ESM-2 15B),2.0,37.8333333333
+lattice_80,Recall,8,Kermut without zero-shot prior,7.0,20.1041666667
+lattice_80,Recall,16,ALDE (boosting + greedy),11.0,17.5833333333
+lattice_80,Recall,16,EVOLVEpro (ESM-2 15B),10.0,18.5104166667
+lattice_80,Recall,16,EvolveRank (ESM-2 15B),4.0,27.4895833333
+lattice_80,Recall,16,EvolveRank (ESM-2 650M),7.0,19.8333333333
+lattice_80,Recall,16,"EvolveRank (ESM-2 650M), zero-shot top-16 init",2.0,36.4583333333
+lattice_80,Recall,16,EvolveRank (ESMC-6B),3.0,28.3854166667
+lattice_80,Recall,16,EvolveRank (SaProt-1.3B),9.0,19.65625
+lattice_80,Recall,16,EvolveRank (SaProt-650M),5.0,26.4479166667
+lattice_80,Recall,16,Kermut,6.0,25.34375
+lattice_80,Recall,16,Kermut + EvolveRank (ESM-2 15B),1.0,38.25
+lattice_80,Recall,16,Kermut without zero-shot prior,8.0,19.8020833333
+lattice_80,FoundTop1,4,ALDE (boosting + greedy),8.0,18.1666666667
+lattice_80,FoundTop1,4,EVOLVEpro (ESM-2 15B),11.0,13.0
+lattice_80,FoundTop1,4,EvolveRank (ESM-2 15B),3.0,22.6666666667
+lattice_80,FoundTop1,4,EvolveRank (ESM-2 650M),10.0,15.1666666667
+lattice_80,FoundTop1,4,"EvolveRank (ESM-2 650M), zero-shot top-16 init",1.0,48.3333333333
+lattice_80,FoundTop1,4,EvolveRank (ESMC-6B),6.0,20.1666666667
+lattice_80,FoundTop1,4,EvolveRank (SaProt-1.3B),9.0,16.3333333333
+lattice_80,FoundTop1,4,EvolveRank (SaProt-650M),5.0,21.6666666667
+lattice_80,FoundTop1,4,Kermut,3.0,22.6666666667
+lattice_80,FoundTop1,4,Kermut + EvolveRank (ESM-2 15B),2.0,41.5
+lattice_80,FoundTop1,4,Kermut without zero-shot prior,7.0,19.1666666667
+lattice_80,FoundTop1,8,ALDE (boosting + greedy),7.0,20.1666666667
+lattice_80,FoundTop1,8,EVOLVEpro (ESM-2 15B),11.0,13.8333333333
+lattice_80,FoundTop1,8,EvolveRank (ESM-2 15B),6.0,23.0
+lattice_80,FoundTop1,8,EvolveRank (ESM-2 650M),10.0,15.1666666667
+lattice_80,FoundTop1,8,"EvolveRank (ESM-2 650M), zero-shot top-16 init",1.0,48.3333333333
+lattice_80,FoundTop1,8,EvolveRank (ESMC-6B),3.0,27.0
+lattice_80,FoundTop1,8,EvolveRank (SaProt-1.3B),9.0,16.6666666667
+lattice_80,FoundTop1,8,EvolveRank (SaProt-650M),4.0,23.3333333333
+lattice_80,FoundTop1,8,Kermut,5.0,23.1666666667
+lattice_80,FoundTop1,8,Kermut + EvolveRank (ESM-2 15B),2.0,43.1666666667
+lattice_80,FoundTop1,8,Kermut without zero-shot prior,8.0,20.0
+lattice_80,FoundTop1,16,ALDE (boosting + greedy),8.0,21.8333333333
+lattice_80,FoundTop1,16,EVOLVEpro (ESM-2 15B),9.0,17.6666666667
+lattice_80,FoundTop1,16,EvolveRank (ESM-2 15B),7.0,23.1666666667
+lattice_80,FoundTop1,16,EvolveRank (ESM-2 650M),11.0,15.1666666667
+lattice_80,FoundTop1,16,"EvolveRank (ESM-2 650M), zero-shot top-16 init",1.0,48.3333333333
+lattice_80,FoundTop1,16,EvolveRank (ESMC-6B),4.0,27.0
+lattice_80,FoundTop1,16,EvolveRank (SaProt-1.3B),10.0,17.0
+lattice_80,FoundTop1,16,EvolveRank (SaProt-650M),5.0,23.8333333333
+lattice_80,FoundTop1,16,Kermut,3.0,27.1666666667
+lattice_80,FoundTop1,16,Kermut + EvolveRank (ESM-2 15B),2.0,45.1666666667
+lattice_80,FoundTop1,16,Kermut without zero-shot prior,6.0,23.5
+lattice_480,P10,8,ALDE (boosting + greedy),7.0,92.2083333333
+lattice_480,P10,8,EVOLVEpro (ESM-2 15B),3.0,98.2291666667
+lattice_480,P10,8,EvolveRank (ESM-2 650M),1.0,98.9375
+lattice_480,P10,8,EvolveRank (ESMC-6B),4.0,98.1875
+lattice_480,P10,8,EvolveRank (SaProt-650M),2.0,98.5416666667
+lattice_480,P10,8,Kermut,5.0,98.0625
+lattice_480,P10,8,Kermut without zero-shot prior,6.0,96.3333333333
+lattice_480,P10,16,ALDE (boosting + greedy),7.0,90.9479166667
+lattice_480,P10,16,EVOLVEpro (ESM-2 15B),5.0,96.6666666667
+lattice_480,P10,16,EvolveRank (ESM-2 650M),2.0,98.59375
+lattice_480,P10,16,EvolveRank (ESMC-6B),3.0,98.0729166667
+lattice_480,P10,16,EvolveRank (SaProt-650M),1.0,99.2291666667
+lattice_480,P10,16,Kermut,4.0,97.2708333333
+lattice_480,P10,16,Kermut without zero-shot prior,6.0,95.5416666667
+lattice_480,P10,32,ALDE (boosting + greedy),7.0,89.9895833333
+lattice_480,P10,32,EVOLVEpro (ESM-2 15B),5.0,95.578125
+lattice_480,P10,32,EvolveRank (ESM-2 650M),2.0,98.6510416667
+lattice_480,P10,32,EvolveRank (ESMC-6B),3.0,98.0989583333
+lattice_480,P10,32,EvolveRank (SaProt-650M),1.0,99.3177083333
+lattice_480,P10,32,Kermut,4.0,96.3489583333
+lattice_480,P10,32,Kermut without zero-shot prior,6.0,94.7083333333
+lattice_480,P10,64,ALDE (boosting + greedy),7.0,88.71875
+lattice_480,P10,64,EVOLVEpro (ESM-2 15B),6.0,93.7083333333
+lattice_480,P10,64,EvolveRank (ESM-2 650M),2.0,97.9296875
+lattice_480,P10,64,EvolveRank (ESMC-6B),3.0,97.0546875
+lattice_480,P10,64,EvolveRank (SaProt-650M),1.0,98.7369791667
+lattice_480,P10,64,Kermut,4.0,95.2291666667
+lattice_480,P10,64,Kermut without zero-shot prior,5.0,93.7291666667
+lattice_480,P10,96,ALDE (boosting + greedy),7.0,87.7864583333
+lattice_480,P10,96,EVOLVEpro (ESM-2 15B),6.0,92.3958333333
+lattice_480,P10,96,EvolveRank (ESM-2 650M),2.0,96.0486111111
+lattice_480,P10,96,EvolveRank (ESMC-6B),3.0,95.0173611111
+lattice_480,P10,96,EvolveRank (SaProt-650M),1.0,97.5399305556
+lattice_480,P10,96,Kermut,4.0,94.3263888889
+lattice_480,P10,96,Kermut without zero-shot prior,5.0,93.0295138889
+lattice_480,P5,8,ALDE (boosting + greedy),7.0,90.7083333333
+lattice_480,P5,8,EVOLVEpro (ESM-2 15B),4.0,98.125
+lattice_480,P5,8,EvolveRank (ESM-2 650M),1.0,98.5
+lattice_480,P5,8,EvolveRank (ESMC-6B),3.0,98.1875
+lattice_480,P5,8,EvolveRank (SaProt-650M),2.0,98.3125
+lattice_480,P5,8,Kermut,5.0,97.4375
+lattice_480,P5,8,Kermut without zero-shot prior,6.0,94.9166666667
+lattice_480,P5,16,ALDE (boosting + greedy),7.0,88.8125
+lattice_480,P5,16,EVOLVEpro (ESM-2 15B),4.0,96.5416666667
+lattice_480,P5,16,EvolveRank (ESM-2 650M),2.0,98.2708333333
+lattice_480,P5,16,EvolveRank (ESMC-6B),3.0,97.96875
+lattice_480,P5,16,EvolveRank (SaProt-650M),1.0,99.1145833333
+lattice_480,P5,16,Kermut,5.0,96.5104166667
+lattice_480,P5,16,Kermut without zero-shot prior,6.0,94.2291666667
+lattice_480,P5,32,ALDE (boosting + greedy),7.0,87.8020833333
+lattice_480,P5,32,EVOLVEpro (ESM-2 15B),5.0,94.8229166667
+lattice_480,P5,32,EvolveRank (ESM-2 650M),2.0,97.9427083333
+lattice_480,P5,32,EvolveRank (ESMC-6B),3.0,97.6145833333
+lattice_480,P5,32,EvolveRank (SaProt-650M),1.0,99.0833333333
+lattice_480,P5,32,Kermut,4.0,95.515625
+lattice_480,P5,32,Kermut without zero-shot prior,6.0,93.4427083333
+lattice_480,P5,64,ALDE (boosting + greedy),7.0,86.1744791667
+lattice_480,P5,64,EVOLVEpro (ESM-2 15B),6.0,92.0677083333
+lattice_480,P5,64,EvolveRank (ESM-2 650M),2.0,95.1380208333
+lattice_480,P5,64,EvolveRank (ESMC-6B),3.0,94.078125
+lattice_480,P5,64,EvolveRank (SaProt-650M),1.0,97.1171875
+lattice_480,P5,64,Kermut,4.0,94.0026041667
+lattice_480,P5,64,Kermut without zero-shot prior,5.0,92.1822916667
+lattice_480,P5,96,ALDE (boosting + greedy),7.0,84.9861111111
+lattice_480,P5,96,EVOLVEpro (ESM-2 15B),6.0,90.1423611111
+lattice_480,P5,96,EvolveRank (ESM-2 650M),3.0,91.9496527778
+lattice_480,P5,96,EvolveRank (ESMC-6B),5.0,90.7881944444
+lattice_480,P5,96,EvolveRank (SaProt-650M),1.0,94.9114583333
+lattice_480,P5,96,Kermut,2.0,92.8333333333
+lattice_480,P5,96,Kermut without zero-shot prior,4.0,90.9913194444
+lattice_480,P1,8,ALDE (boosting + greedy),7.0,86.25
+lattice_480,P1,8,EVOLVEpro (ESM-2 15B),2.0,96.2916666667
+lattice_480,P1,8,EvolveRank (ESM-2 650M),3.0,96.2291666667
+lattice_480,P1,8,EvolveRank (ESMC-6B),3.0,96.2291666667
+lattice_480,P1,8,EvolveRank (SaProt-650M),1.0,97.9375
+lattice_480,P1,8,Kermut,5.0,95.8125
+lattice_480,P1,8,Kermut without zero-shot prior,6.0,92.3541666667
+lattice_480,P1,16,ALDE (boosting + greedy),7.0,83.4583333333
+lattice_480,P1,16,EVOLVEpro (ESM-2 15B),4.0,93.4791666667
+lattice_480,P1,16,EvolveRank (ESM-2 650M),3.0,93.6875
+lattice_480,P1,16,EvolveRank (ESMC-6B),5.0,91.9270833333
+lattice_480,P1,16,EvolveRank (SaProt-650M),1.0,97.0416666667
+lattice_480,P1,16,Kermut,2.0,94.25
+lattice_480,P1,16,Kermut without zero-shot prior,6.0,91.2604166667
+lattice_480,P1,32,ALDE (boosting + greedy),7.0,79.5572916667
+lattice_480,P1,32,EVOLVEpro (ESM-2 15B),5.0,89.9739583333
+lattice_480,P1,32,EvolveRank (ESM-2 650M),3.0,90.4375
+lattice_480,P1,32,EvolveRank (ESMC-6B),6.0,88.4791666667
+lattice_480,P1,32,EvolveRank (SaProt-650M),1.0,94.4895833333
+lattice_480,P1,32,Kermut,2.0,92.5208333333
+lattice_480,P1,32,Kermut without zero-shot prior,4.0,90.0989583333
+lattice_480,P1,64,ALDE (boosting + greedy),7.0,70.3671875
+lattice_480,P1,64,EVOLVEpro (ESM-2 15B),6.0,81.03125
+lattice_480,P1,64,EvolveRank (ESM-2 650M),4.0,84.2526041667
+lattice_480,P1,64,EvolveRank (ESMC-6B),5.0,83.375
+lattice_480,P1,64,EvolveRank (SaProt-650M),3.0,87.1145833333
+lattice_480,P1,64,Kermut,1.0,89.3619791667
+lattice_480,P1,64,Kermut without zero-shot prior,2.0,87.1614583333
+lattice_480,P1,96,ALDE (boosting + greedy),7.0,58.828125
+lattice_480,P1,96,EVOLVEpro (ESM-2 15B),6.0,67.9305555556
+lattice_480,P1,96,EvolveRank (ESM-2 650M),5.0,68.5677083333
+lattice_480,P1,96,EvolveRank (ESMC-6B),4.0,69.1336805556
+lattice_480,P1,96,EvolveRank (SaProt-650M),3.0,73.2065972222
+lattice_480,P1,96,Kermut,1.0,76.9635416667
+lattice_480,P1,96,Kermut without zero-shot prior,2.0,75.0954861111
+lattice_480,Recall,8,ALDE (boosting + greedy),7.0,38.2083333333
+lattice_480,Recall,8,EVOLVEpro (ESM-2 15B),6.0,51.7083333333
+lattice_480,Recall,8,EvolveRank (ESM-2 650M),5.0,53.6041666667
+lattice_480,Recall,8,EvolveRank (ESMC-6B),1.0,62.7291666667
+lattice_480,Recall,8,EvolveRank (SaProt-650M),4.0,55.2708333333
+lattice_480,Recall,8,Kermut,3.0,57.7291666667
+lattice_480,Recall,8,Kermut without zero-shot prior,2.0,58.2916666667
+lattice_480,Recall,16,ALDE (boosting + greedy),7.0,38.875
+lattice_480,Recall,16,EVOLVEpro (ESM-2 15B),6.0,50.03125
+lattice_480,Recall,16,EvolveRank (ESM-2 650M),5.0,52.84375
+lattice_480,Recall,16,EvolveRank (ESMC-6B),1.0,59.0
+lattice_480,Recall,16,EvolveRank (SaProt-650M),3.0,55.09375
+lattice_480,Recall,16,Kermut,4.0,54.9791666667
+lattice_480,Recall,16,Kermut without zero-shot prior,2.0,55.4270833333
+lattice_480,Recall,32,ALDE (boosting + greedy),7.0,41.8125
+lattice_480,Recall,32,EVOLVEpro (ESM-2 15B),5.0,53.78125
+lattice_480,Recall,32,EvolveRank (ESM-2 650M),6.0,53.1770833333
+lattice_480,Recall,32,EvolveRank (ESMC-6B),1.0,58.7083333333
+lattice_480,Recall,32,EvolveRank (SaProt-650M),4.0,55.0260416667
+lattice_480,Recall,32,Kermut,3.0,57.2083333333
+lattice_480,Recall,32,Kermut without zero-shot prior,2.0,57.859375
+lattice_480,Recall,64,ALDE (boosting + greedy),7.0,43.0572916667
+lattice_480,Recall,64,EVOLVEpro (ESM-2 15B),4.0,54.6067708333
+lattice_480,Recall,64,EvolveRank (ESM-2 650M),6.0,52.5651041667
+lattice_480,Recall,64,EvolveRank (ESMC-6B),3.0,57.0963541667
+lattice_480,Recall,64,EvolveRank (SaProt-650M),5.0,53.1197916667
+lattice_480,Recall,64,Kermut,2.0,57.9895833333
+lattice_480,Recall,64,Kermut without zero-shot prior,1.0,58.2317708333
+lattice_480,Recall,96,ALDE (boosting + greedy),7.0,44.0017361111
+lattice_480,Recall,96,EVOLVEpro (ESM-2 15B),4.0,53.4236111111
+lattice_480,Recall,96,EvolveRank (ESM-2 650M),6.0,51.2708333333
+lattice_480,Recall,96,EvolveRank (ESMC-6B),3.0,55.0850694444
+lattice_480,Recall,96,EvolveRank (SaProt-650M),5.0,52.1944444444
+lattice_480,Recall,96,Kermut,2.0,57.6388888889
+lattice_480,Recall,96,Kermut without zero-shot prior,1.0,57.8506944444
+lattice_480,FoundTop1,8,ALDE (boosting + greedy),7.0,43.5
+lattice_480,FoundTop1,8,EVOLVEpro (ESM-2 15B),5.0,53.6666666667
+lattice_480,FoundTop1,8,EvolveRank (ESM-2 650M),6.0,50.6666666667
+lattice_480,FoundTop1,8,EvolveRank (ESMC-6B),4.0,58.3333333333
+lattice_480,FoundTop1,8,EvolveRank (SaProt-650M),3.0,60.1666666667
+lattice_480,FoundTop1,8,Kermut,2.0,69.1666666667
+lattice_480,FoundTop1,8,Kermut without zero-shot prior,1.0,70.8333333333
+lattice_480,FoundTop1,16,ALDE (boosting + greedy),6.0,53.5
+lattice_480,FoundTop1,16,EVOLVEpro (ESM-2 15B),3.0,62.0
+lattice_480,FoundTop1,16,EvolveRank (ESM-2 650M),7.0,52.3333333333
+lattice_480,FoundTop1,16,EvolveRank (ESMC-6B),5.0,58.5
+lattice_480,FoundTop1,16,EvolveRank (SaProt-650M),4.0,60.5
+lattice_480,FoundTop1,16,Kermut,2.0,69.8333333333
+lattice_480,FoundTop1,16,Kermut without zero-shot prior,1.0,71.5
+lattice_480,FoundTop1,32,ALDE (boosting + greedy),6.0,57.0
+lattice_480,FoundTop1,32,EVOLVEpro (ESM-2 15B),3.0,62.1666666667
+lattice_480,FoundTop1,32,EvolveRank (ESM-2 650M),7.0,52.5
+lattice_480,FoundTop1,32,EvolveRank (ESMC-6B),5.0,58.5
+lattice_480,FoundTop1,32,EvolveRank (SaProt-650M),4.0,60.5
+lattice_480,FoundTop1,32,Kermut,2.0,70.1666666667
+lattice_480,FoundTop1,32,Kermut without zero-shot prior,1.0,71.6666666667
+lattice_480,FoundTop1,64,ALDE (boosting + greedy),6.0,57.1666666667
+lattice_480,FoundTop1,64,EVOLVEpro (ESM-2 15B),3.0,62.1666666667
+lattice_480,FoundTop1,64,EvolveRank (ESM-2 650M),7.0,52.5
+lattice_480,FoundTop1,64,EvolveRank (ESMC-6B),5.0,58.5
+lattice_480,FoundTop1,64,EvolveRank (SaProt-650M),4.0,60.6666666667
+lattice_480,FoundTop1,64,Kermut,1.0,72.0
+lattice_480,FoundTop1,64,Kermut without zero-shot prior,2.0,71.6666666667
+lattice_480,FoundTop1,96,ALDE (boosting + greedy),6.0,57.3333333333
+lattice_480,FoundTop1,96,EVOLVEpro (ESM-2 15B),3.0,64.0
+lattice_480,FoundTop1,96,EvolveRank (ESM-2 650M),7.0,52.8333333333
+lattice_480,FoundTop1,96,EvolveRank (ESMC-6B),5.0,58.5
+lattice_480,FoundTop1,96,EvolveRank (SaProt-650M),4.0,61.0
+lattice_480,FoundTop1,96,Kermut,2.0,72.0
+lattice_480,FoundTop1,96,Kermut without zero-shot prior,1.0,73.6666666667

@@ -1,0 +1,121 @@
+method,regime,property,p95,n
+VenusREM,Zero-shot,Abundance,20.83333333333333,9
+VenusREM,Zero-shot,Activity,5.882352941176471,17
+VenusREM,Zero-shot,Binding,11.875,10
+VenusREM,Zero-shot,Expression,10.625,10
+VenusREM,Zero-shot,OrganismalFitness,9.75,50
+VenusREM,Zero-shot,Stability,20.66815856777493,391
+ESM-2 650M,Zero-shot,Abundance,32.638888888888886,9
+ESM-2 650M,Zero-shot,Activity,8.088235294117647,17
+ESM-2 650M,Zero-shot,Binding,6.875,10
+ESM-2 650M,Zero-shot,Expression,6.25,10
+ESM-2 650M,Zero-shot,OrganismalFitness,12.0,50
+ESM-2 650M,Zero-shot,Stability,19.437340153452684,391
+ESMC-6B,Zero-shot,Abundance,21.52777777777778,9
+ESMC-6B,Zero-shot,Activity,6.617647058823529,17
+ESMC-6B,Zero-shot,Binding,6.25,10
+ESMC-6B,Zero-shot,Expression,7.5,10
+ESMC-6B,Zero-shot,OrganismalFitness,9.125,50
+ESMC-6B,Zero-shot,Stability,19.421355498721223,391
+ESM-1v,Zero-shot,Abundance,27.77777777777778,9
+ESM-1v,Zero-shot,Activity,9.191176470588236,17
+ESM-1v,Zero-shot,Binding,15.625,10
+ESM-1v,Zero-shot,Expression,9.375,10
+ESM-1v,Zero-shot,OrganismalFitness,9.875,50
+ESM-1v,Zero-shot,Stability,17.854859335038363,391
+ESM-2 3B,Zero-shot,Abundance,27.08333333333333,9
+ESM-2 3B,Zero-shot,Activity,9.558823529411764,17
+ESM-2 3B,Zero-shot,Binding,7.5,10
+ESM-2 3B,Zero-shot,Expression,5.0,10
+ESM-2 3B,Zero-shot,OrganismalFitness,10.5,50
+ESM-2 3B,Zero-shot,Stability,17.631074168797955,391
+ESM-2 15B,Zero-shot,Abundance,25.694444444444443,9
+ESM-2 15B,Zero-shot,Activity,5.147058823529412,17
+ESM-2 15B,Zero-shot,Binding,6.25,10
+ESM-2 15B,Zero-shot,Expression,12.5,10
+ESM-2 15B,Zero-shot,OrganismalFitness,11.125,50
+ESM-2 15B,Zero-shot,Stability,16.656010230179028,391
+LFB (ESM-2 650M),Zero-shot,Abundance,24.30555555555556,9
+LFB (ESM-2 650M),Zero-shot,Activity,7.352941176470588,17
+LFB (ESM-2 650M),Zero-shot,Binding,6.875,10
+LFB (ESM-2 650M),Zero-shot,Expression,10.0,10
+LFB (ESM-2 650M),Zero-shot,OrganismalFitness,11.625,50
+LFB (ESM-2 650M),Zero-shot,Stability,17.934782608695652,391
+LFB (ESM-2 15B),Zero-shot,Abundance,22.916666666666668,9
+LFB (ESM-2 15B),Zero-shot,Activity,8.455882352941176,17
+LFB (ESM-2 15B),Zero-shot,Binding,6.25,10
+LFB (ESM-2 15B),Zero-shot,Expression,8.75,10
+LFB (ESM-2 15B),Zero-shot,OrganismalFitness,11.0,50
+LFB (ESM-2 15B),Zero-shot,Stability,17.103580562659847,391
+MULTI-evolve,Zero-shot,Abundance,21.875,8
+MULTI-evolve,Zero-shot,Activity,10.294117647058824,17
+MULTI-evolve,Zero-shot,Binding,8.75,10
+MULTI-evolve,Zero-shot,Expression,10.0,10
+MULTI-evolve,Zero-shot,OrganismalFitness,11.0,50
+MULTI-evolve,Zero-shot,Stability,15.220207253886011,386
+Hsu n=80,Supervised,Stability,34.01694373401534,391
+Hsu n=80,Supervised,OrganismalFitness,32.4,50
+Hsu n=80,Supervised,Binding,35.6875,10
+Hsu n=80,Supervised,Activity,29.852941176470587,17
+Hsu n=80,Supervised,Expression,32.4375,10
+Hsu n=80,Supervised,Abundance,34.44444444444444,9
+Kermut n=80,Supervised,Abundance,38.19444444444444,9
+Kermut n=80,Supervised,Activity,21.948529411764707,17
+Kermut n=80,Supervised,Binding,31.375,10
+Kermut n=80,Supervised,Expression,33.6875,10
+Kermut n=80,Supervised,OrganismalFitness,30.8875,50
+Kermut n=80,Supervised,Stability,43.41432225063939,391
+FSFP n=80,Supervised,Abundance,39.23611111111112,9
+FSFP n=80,Supervised,Activity,13.823529411764708,17
+FSFP n=80,Supervised,Binding,31.125,10
+FSFP n=80,Supervised,Expression,24.1875,10
+FSFP n=80,Supervised,OrganismalFitness,19.0625,50
+FSFP n=80,Supervised,Stability,42.423273657289,391
+EvolveRank,Active,Abundance,56.73611111111112,9
+EvolveRank,Active,Activity,51.69117647058823,17
+EvolveRank,Active,Binding,56.8125,10
+EvolveRank,Active,Expression,60.125,10
+EvolveRank,Active,OrganismalFitness,56.35,50
+EvolveRank,Active,Stability,75.41080562659846,391
+EVOLVEpro,Active,Abundance,38.81944444444444,9
+EVOLVEpro,Active,Activity,46.28676470588236,17
+EVOLVEpro,Active,Binding,45.5,10
+EVOLVEpro,Active,Expression,57.25,10
+EVOLVEpro,Active,OrganismalFitness,47.7,50
+EVOLVEpro,Active,Stability,66.24360613810742,391
+Kermut (active),Active,Abundance,70.34722222222223,9
+Kermut (active),Active,Activity,41.91176470588236,17
+Kermut (active),Active,Binding,47.0,10
+Kermut (active),Active,Expression,54.3125,10
+Kermut (active),Active,OrganismalFitness,49.475,50
+Kermut (active),Active,Stability,73.03548593350384,391
+SaProt-650M,Zero-shot,Stability,21.72314578005115,391
+SaProt-650M,Zero-shot,OrganismalFitness,8.75,50
+SaProt-650M,Zero-shot,Activity,9.558823529411764,17
+SaProt-650M,Zero-shot,Binding,10.625,10
+SaProt-650M,Zero-shot,Expression,10.625,10
+SaProt-650M,Zero-shot,Abundance,27.77777777777778,9
+VespaG,Zero-shot,Binding,5.625,10
+VespaG,Zero-shot,Stability,8.951406649616368,391
+VespaG,Zero-shot,OrganismalFitness,12.625,50
+VespaG,Zero-shot,Activity,9.926470588235292,17
+VespaG,Zero-shot,Abundance,13.88888888888889,9
+VespaG,Zero-shot,Expression,3.125,10
+EVOLVEpro (ESM-2 650M),Supervised,Abundance,32.5,9
+EVOLVEpro (ESM-2 650M),Supervised,Activity,25.58823529411765,17
+EVOLVEpro (ESM-2 650M),Supervised,Binding,31.375,10
+EVOLVEpro (ESM-2 650M),Supervised,Expression,33.6875,10
+EVOLVEpro (ESM-2 650M),Supervised,OrganismalFitness,29.1875,50
+EVOLVEpro (ESM-2 650M),Supervised,Stability,40.72890025575448,391
+EvolveRank (ESM-2 650M),Supervised,Abundance,40.69444444444444,9
+EvolveRank (ESM-2 650M),Supervised,Activity,33.1985294117647,17
+EvolveRank (ESM-2 650M),Supervised,Binding,38.75,10
+EvolveRank (ESM-2 650M),Supervised,Expression,38.5,10
+EvolveRank (ESM-2 650M),Supervised,OrganismalFitness,36.8375,50
+EvolveRank (ESM-2 650M),Supervised,Stability,44.91048593350384,391
+EvolveRank (SaProt-650M),Supervised,Abundance,50.27777777777778,9
+EvolveRank (SaProt-650M),Supervised,Activity,34.375,17
+EvolveRank (SaProt-650M),Supervised,Binding,37.0,10
+EvolveRank (SaProt-650M),Supervised,Expression,39.875,10
+EvolveRank (SaProt-650M),Supervised,OrganismalFitness,36.2125,50
+EvolveRank (SaProt-650M),Supervised,Stability,48.8235294117647,391

@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "evolvegym"
+version = "0.1.0"
+description = "EvolveGym: A fixed-budget benchmark for machine-learning-guided directed evolution"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+dependencies = [
+    "numpy",
+    "pandas",
+    "scipy",
+]
+
+[project.optional-dependencies]
+plotting = ["matplotlib"]
+dev = ["pytest"]
+
+[project.scripts]
+evolvegym = "evolvegym.cli:main"
+
+[tool.setuptools]
+packages = ["evolvegym"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
